@@ -53,3 +53,9 @@ się w tym celu proste działanie trygonometryczne.
 ![Screenshot_6](https://user-images.githubusercontent.com/33938646/71519258-1e422900-28b7-11ea-884a-708205e9599d.png)
 ![Screenshot_7](https://user-images.githubusercontent.com/33938646/71519275-344fe980-28b7-11ea-9f2b-1b2ef4714fd6.png)
 ![Screenshot_8](https://user-images.githubusercontent.com/33938646/71519310-58abc600-28b7-11ea-860f-2800003a3c87.png)
+
+### Panel użytkownika
+![Screenshot_3](https://user-images.githubusercontent.com/33938646/71519497-0919ca00-28b8-11ea-9031-90a42b20275a.png)
+![Screenshot_4](https://user-images.githubusercontent.com/33938646/71519502-0f0fab00-28b8-11ea-9c01-2bbff95a6d90.png)
+
+![panel](https://user-images.githubusercontent.com/33938646/71519454-dd96df80-28b7-11ea-8ebd-bd3964e51073.jpg)
