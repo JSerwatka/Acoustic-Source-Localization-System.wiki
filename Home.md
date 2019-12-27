@@ -15,6 +15,6 @@ mikrofonów.
 10. Wyliczany jest ostateczny kąt względem środka matrycy.
 11. Dane o kącie przesyłane są do panelu użytkownika.
 12. Na panelu użytkownika wyświetlane są następujące dane:
-* ostateczny kąt padania dźwięku,
-* wykres badanego sygnału dla jednego z mikrofonów,
-* wykres TDoA dla jednej z par mikrofonów.
+* * ostateczny kąt padania dźwięku,
+* * wykres badanego sygnału dla jednego z mikrofonów,
+* * wykres TDoA dla jednej z par mikrofonów.
