@@ -40,7 +40,8 @@ W celu zwiększenia dokładności wyników należy skorzystać z odpowiedniej fi
 Najczęściej badanymi weighting functions są: _Roth_, _Smoothed COherence Transform_ (SCOT), _Phase_
 _Transform_ (PHAT) oraz _Eckart Filter_. Wiele z tych analiz wyraźnie wskazuje, że najbardziej skuteczną
 metodą jest GCC-PHAT. To podejście jest też najczęściej używane w podobnych projektach. Charakteryzuje się ono prostotą obliczeń, przy jednoczesnej dużej dokładności w szacowaniu TDoA, przez co jest niezwykle użyteczna w systemach lokalizacji dźwięku działających w czasie rzeczywistym. PHAT można przedstawić za pomocą następującego równania:
-![Screenshot_5](https://user-images.githubusercontent.com/33938646/71519173-ae33a300-28b6-11ea-9281-5bf1ef03cee1.png)
+![Screenshot_22](https://user-images.githubusercontent.com/33938646/71519381-9f99bb80-28b7-11ea-898d-7dc9f9d16523.png)
+
 
 Schemat blokowy metody oszacowania TDoA, z wykorzystaniem _generalized_
 _cross-correlatio_n:
