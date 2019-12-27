@@ -37,3 +37,18 @@ Podstawową metodą wyliczania TDoA jest _Cross-correlation_ (CC). Polega ona na
 W celu zwiększenia dokładności wyników należy skorzystać z odpowiedniej filtracji i funkcji nadającej wagę (ang. _weighting function_), aby wzmocnić istotne elementy sygnału i wytłumić niepotrzebny szum. W ten sposób otrzymujemy _Generalized Cross-Correlation_, którą można przedstawić za pomocą następującego równania:
 ![Screenshot_4](https://user-images.githubusercontent.com/33938646/71518874-4b8dd780-28b5-11ea-8fdf-c8c05ccb2394.png)
 
+Najczęściej badanymi weighting functions są: _Roth_, _Smoothed COherence Transform_ (SCOT), _Phase_
+_Transform_ (PHAT) oraz _Eckart Filter_. Wiele z tych analiz wyraźnie wskazuje, że najbardziej skuteczną
+metodą jest GCC-PHAT. To podejście jest też najczęściej używane w podobnych projektach. Charakteryzuje się ono prostotą obliczeń, przy jednoczesnej dużej dokładności w szacowaniu TDoA, przez co jest niezwykle użyteczna w systemach lokalizacji dźwięku działających w czasie rzeczywistym. PHAT można przedstawić za pomocą następującego równania:
+![Screenshot_5](https://user-images.githubusercontent.com/33938646/71519173-ae33a300-28b6-11ea-9281-5bf1ef03cee1.png)
+
+Schemat blokowy metody oszacowania TDoA, z wykorzystaniem _generalized_
+_cross-correlatio_n:
+![GCC](https://user-images.githubusercontent.com/33938646/71519207-d28f7f80-28b6-11ea-8b23-c52e10f75539.jpg)
+
+### Wyliczenie kąta
+Znajomość TDoA pozwala na obliczenie kąta padania fali akustycznej na parę mikrofonów. Wykorzystuje
+się w tym celu proste działanie trygonometryczne.
+![Screenshot_6](https://user-images.githubusercontent.com/33938646/71519258-1e422900-28b7-11ea-884a-708205e9599d.png)
+![Screenshot_7](https://user-images.githubusercontent.com/33938646/71519275-344fe980-28b7-11ea-9f2b-1b2ef4714fd6.png)
+![Screenshot_8](https://user-images.githubusercontent.com/33938646/71519310-58abc600-28b7-11ea-860f-2800003a3c87.png)
