@@ -1,4 +1,4 @@
-Opis działania programu
+### Opis działania programu
 Poniżej znajduje si˛e uproszczony opis kolejnych kroków działania systemu:
 1. Po wzmocnieniu sygnału, jest on próbkowany z wybraną częstotliwością (domyślnie – 50 kS/s).
 2. Sygnał jest filtrowany filtrem górnoprzepustowym o częstotliwości granicznej 2:5 kHz.
@@ -15,6 +15,6 @@ mikrofonów.
 10. Wyliczany jest ostateczny kąt względem środka matrycy.
 11. Dane o kącie przesyłane są do panelu użytkownika.
 12. Na panelu użytkownika wyświetlane są następujące dane:
-– ostateczny kąt padania dźwięku,
-– wykres badanego sygnału dla jednego z mikrofonów,
-– wykres TDoA dla jednej z par mikrofonów.
+* ostateczny kąt padania dźwięku,
+* wykres badanego sygnału dla jednego z mikrofonów,
+* wykres TDoA dla jednej z par mikrofonów.
