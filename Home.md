@@ -1,3 +1,11 @@
+## Spis treści
+- [Cele projektu](#cele-projektu)
+- [Opis działania programu](#opis-działania-programu)
+- [Metoda pomiaru TDoA](#metoda-pomiaru-tdoa)
+- [Wyliczanie kąta](#wyliczanie-kąta)
+- [Panel użytkownika](#panel-użytkownika)
+
+
 ### Cele projektu
 Celem poniższej pracy jest zaprojektowanie i wykonanie systemu lokalizacji źródła akustycznego (ang. _acoustic source localization system_) z wykorzystaniem oprogramowania _LabVIEW _oraz urządzenia _sbRIO-9636_ od _National Instruments_. Przyrząd ma za zadanie podanie lokalizacji dźwięku (ang.
 _Direction of Arrival_ (DoA)) w czasie rzeczywistym, w formie odchylenia kąta względem środka urządzenia. Cały system składa się z trzech głównych elementów: czterech mikrofonów, czterech wzmacniaczy mikrofonowych oraz _sbRIO-9636_. Wspomniany wyżej kąt, jest wyliczany na podstawie opóźnień sygnałów akustycznych (ang. _Time Difference of Arrival_(TDoA)), pomiędzy kolejnymi parami mikrofonów. Dalej, z zebranych w ten sposób danych, można wyliczyć położenie źródła dźwięku względem środka urządzenia.
@@ -47,7 +55,7 @@ Schemat blokowy metody oszacowania TDoA, z wykorzystaniem _generalized_
 _cross-correlatio_n:
 ![GCC](https://user-images.githubusercontent.com/33938646/71519207-d28f7f80-28b6-11ea-8b23-c52e10f75539.jpg)
 
-### Wyliczenie kąta
+### Wyliczanie kąta
 Znajomość TDoA pozwala na obliczenie kąta padania fali akustycznej na parę mikrofonów. Wykorzystuje
 się w tym celu proste działanie trygonometryczne.
 ![Screenshot_6](https://user-images.githubusercontent.com/33938646/71519258-1e422900-28b7-11ea-884a-708205e9599d.png)
